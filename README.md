@@ -8,4 +8,6 @@ Os arquivos ficam nas **Releases** deste repositório, não nas pastas do códig
 |---|---|
 | `incra-2026-10` | `snci_XX.zip`: INCRA SNCI, imóveis certificados (cópia de 16/10/2026). `assentamentos_XX.zip`: INCRA, projetos de assentamento (via FUNAI/CMR). |
 
+| `estaduais-2026-12` | `embargos_estaduais_XX.zip`: embargos dos órgãos ambientais estaduais (RO: SEDAM, KML público baixado em 16/12/2026). |
+
 Cada `.zip` traz um GeoPackage em SIRGAS 2000 (EPSG:4674). `XX` é a sigla da UF.
